@@ -1,0 +1,21 @@
+# ユーザーが作成する設定ファイル
+public/js/data.js
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+memo.txt
+.pdf

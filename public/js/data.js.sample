@@ -1,0 +1,69 @@
+// プロフィールリンクページの設定ファイル
+// このファイルを data.js にコピーして編集してください
+
+const profileData = {
+  // プロフィール情報
+  profile: {
+    name: "あなたの名前",
+    bio: "プロフィール説明文をここに入力",
+    avatarUrl: "./images/avatar.svg", // プロフィール画像のパス（オプション）
+    backgroundColor: "#f5f5f5", // 背景色
+    textColor: "#333333", // テキスト色
+    accentColor: "#4a90e2" // アクセントカラー（ボタンなど）
+  },
+
+  // メインリンクボタン
+  links: [
+    {
+      title: "公式サイト",
+      url: "https://example.com",
+      icon: "🌐" // 絵文字アイコン（オプション）
+    },
+    {
+      title: "ブログ",
+      url: "https://blog.example.com",
+      icon: "📝"
+    },
+    {
+      title: "オンラインショップ",
+      url: "https://shop.example.com",
+      icon: "🛒"
+    },
+    {
+      title: "お問い合わせ",
+      url: "mailto:contact@example.com",
+      icon: "✉️"
+    }
+  ],
+
+  // SNSアイコンリンク
+  social: [
+    {
+      platform: "twitter",
+      url: "https://twitter.com/yourusername",
+      label: "Twitter"
+    },
+    {
+      platform: "instagram",
+      url: "https://instagram.com/yourusername",
+      label: "Instagram"
+    },
+    {
+      platform: "youtube",
+      url: "https://youtube.com/@yourusername",
+      label: "YouTube"
+    },
+    {
+      platform: "github",
+      url: "https://github.com/yourusername",
+      label: "GitHub"
+    }
+  ],
+
+  // SEO・OGP設定
+  seo: {
+    title: "あなたの名前 | リンク集",
+    description: "あなたのプロフィールと各種リンクをまとめたページです",
+    ogImageUrl: "./images/og-image.svg" // OGP画像のパス
+  }
+};
