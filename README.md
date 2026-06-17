@@ -44,7 +44,7 @@ profile-link/
 ### 1. プロジェクトをダウンロード
 
 ```bash
-git clone https://github.com/ymurai/profile-link.git
+git clone https://github.com/murai-dev/profile-link.git
 cd profile-link
 ```
 
@@ -147,10 +147,6 @@ social: [
   }
 ]
 ```
-
-## スクリーンショット
-
-（※ここにスクリーンショットを追加してください）
 
 ## 技術スタック
 
